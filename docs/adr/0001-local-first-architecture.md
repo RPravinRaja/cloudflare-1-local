@@ -1,7 +1,7 @@
 # 0001: Local-First Static PWA Architecture
 
 - **Status:** Accepted
-- **Date:** 2026-12-26
+- **Date:** 2027-01-01
 
 ## Context
 
