@@ -52,4 +52,4 @@ Upgrade to `cloudflare/2-local-sqlite` to add local SQLite WASM (`opfs-sahpool`)
 
 ## License
 
-[MIT](LICENSE) © 2026 Pravin Raja R
+[MIT](LICENSE) © 2027 Pravin Raja R
